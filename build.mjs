@@ -130,7 +130,7 @@ page('index','Denis Vuong — Développeur full-stack','Découvrez les projets w
     <div class="experience-copy"><h3 id="vincennes-title">Mairie de Vincennes</h3><strong>Ingénieur intégrateur low-code en alternance</strong>
     <p>Je travaillerai avec les agents de la Ville pour comprendre leurs besoins et développer des applications pour les services municipaux. Avec Node-RED et Joget, je relierai ces applications aux outils existants pour automatiser les échanges de données.</p></div>
     <figure class="experience-preview"><div class="preview-media"><img src="assets/vincennes.jpg" alt="Façade de l’hôtel de ville de Vincennes" width="960" height="1202" loading="lazy"></div><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Vincennes_6.jpg">Chabe01</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · recadrée</figcaption></figure></article>
-    <article class="experience" tabindex="0" aria-labelledby="ats-title"><div>Février – avril 2025<small>Hô Chi Minh-Ville, Vietnam</small></div>
+    <article class="experience" aria-labelledby="ats-title"><div>Février – avril 2025<small>Hô Chi Minh-Ville, Vietnam</small></div>
     <div class="experience-copy"><h3 id="ats-title">ATS Vietnam</h3><strong>Stage en développement IA et automatisation</strong>
     <p>Les équipes devaient transférer des milliers de lignes de nomenclatures depuis Excel vers SAP. J’ai créé des flux dans Power Automate pour extraire les données, parcourir les lignes et appliquer les conditions de saisie dans SAP.</p>
     <p>J’ai aussi travaillé sur Odoo, un logiciel de gestion open source. J’ai paramétré les modules de gestion des produits et de facturation et manipulé les données associées.</p></div>
@@ -144,12 +144,14 @@ page('index','Denis Vuong — Développeur full-stack','Découvrez les projets w
   </section>
   <section class="resume band" id="etudes">
     <h2>Mes <em>études</em></h2>
-    <article><div>2026 – 2029<small>Le Kremlin-Bicêtre</small></div><div><h3>Epitech Paris</h3><strong>Master of Science · En cours</strong>
+    <article class="experience"><div>2026 – 2029<small>Le Kremlin-Bicêtre</small></div><div class="experience-copy"><h3>Epitech Paris</h3><strong>Master of Science · En cours</strong>
     <p>À Epitech, j’apprends à concevoir une application web ou mobile de bout en bout. Je définis les données dont l’interface a besoin, je crée les échanges avec le serveur et je prépare le déploiement.</p>
-    <p>En algorithmique, j’apprends à comparer plusieurs façons de résoudre un problème. En administration système, je m’exerce à configurer l’environnement dans lequel tourne l’application.</p></div></article>
-    <article><div>2023 – 2026<small>Villetaneuse</small></div><div><h3>IUT de Villetaneuse</h3><strong>DUT informatique · Université Sorbonne Paris Nord</strong>
+    <p>En algorithmique, j’apprends à comparer plusieurs façons de résoudre un problème. En administration système, je m’exerce à configurer l’environnement dans lequel tourne l’application.</p></div>
+    <figure class="experience-preview"><div class="preview-media logo-preview school-logo"><img src="assets/epitech.svg" loading="lazy" alt="Epitech"></div></figure></article>
+    <article class="experience"><div>2023 – 2026<small>Villetaneuse</small></div><div class="experience-copy"><h3>IUT de Villetaneuse</h3><strong>DUT informatique · Université Sorbonne Paris Nord</strong>
     <p>À l’IUT, j’ai appris à décomposer un problème en étapes, à les traduire en code et à vérifier le résultat avec des tests. En bases de données, j’ai appris à organiser les informations en tables et à les croiser avec des requêtes SQL.</p>
-    <p>En équipe, on se répartissait les tâches et on utilisait Git pour réunir nos modifications. En présentant nos applications, j’ai appris à expliquer mes choix techniques.</p></div></article>
+    <p>En équipe, on se répartissait les tâches et on utilisait Git pour réunir nos modifications. En présentant nos applications, j’ai appris à expliquer mes choix techniques.</p></div>
+    <figure class="experience-preview"><div class="preview-media logo-preview school-logo"><img src="assets/sorbonne.png" loading="lazy" alt="Université Sorbonne Paris Nord"></div></figure></article>
   </section>`);
 const backLink = `<a class="inline back" href="./#projets">${back}Projets choisis</a>`;
 page('projets','Tous les projets — Denis Vuong','Projets et dépôts de Denis Vuong.',`${backLink}<h1>Tous les <em>projets</em></h1>

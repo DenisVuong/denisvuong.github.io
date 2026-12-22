@@ -171,3 +171,14 @@ function setupMotion() {
 }
 setupMotion();
 motion.addEventListener('change', setupMotion);
+
+if ('IntersectionObserver' in window) {
+  const previews = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('appeared');
+      previews.unobserve(entry.target);
+    }
+  }, {threshold: 0.1});
+  document.querySelectorAll('.experience-preview').forEach(figure => previews.observe(figure));
+}
