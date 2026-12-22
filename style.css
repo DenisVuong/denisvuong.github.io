@@ -290,9 +290,11 @@ main>.jolly img+img{width:40%}
   .experience-copy{grid-column:2;grid-row:1/3}
   .experience-preview{grid-column:1;grid-row:2}
 }
-@media(min-width:801px) and (hover:hover) and (pointer:fine){
-  .experience-preview{opacity:0;transform:translateY(8px);transition:opacity .25s,transform .35s var(--ease)}
-  .experience:is(:hover,:focus-within) .experience-preview{opacity:1;transform:none}
+#etudes .school-logo{background:white}
+#etudes .school-logo:has(img[src$="sorbonne.png"]){background:var(--ink)}
+@media(prefers-reduced-motion:no-preference){
+  .experience-preview.appeared{animation:resume-appear .6s var(--ease)}
+  @keyframes resume-appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 }
 .tech-list{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;list-style:none;padding:0;margin:0;min-width:0}
 .tech-list li{display:flex;align-items:center;gap:8px}
@@ -397,5 +399,4 @@ main>.jolly img+img{width:40%}
 
 /* La mairie reste visible aux côtés du parcours. */
 .vincennes .preview-media img{object-fit:cover;object-position:center 48%}
-@media(min-width:801px) and (hover:hover) and (pointer:fine){.vincennes .experience-preview{opacity:1;transform:none}}
 @media(max-width:430px){.section-head .all-projects{padding:10px 13px}}
