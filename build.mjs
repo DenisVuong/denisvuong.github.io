@@ -46,6 +46,7 @@ const projects = [
     ]
   }
 ];
+projects.sort((a,b) => ['jolly','dexia','savane'].indexOf(a.id) - ['jolly','dexia','savane'].indexOf(b.id));
 const archive = [
   ['Gestion de stages','Plateforme de suivi','LiOlivier/SAE-S3.01'],
   ['Mini Bitly','Raccourcisseur d’URL','DenisVuong/mini_bitly'],
@@ -113,7 +114,7 @@ page('index','Denis Vuong — Développeur full-stack','Découvrez les projets w
     <p>Moi, c’est Denis Vuong. Je développe des applications web et mobiles, de l’interface au serveur.</p>${social}</div>
     <figure class="hero-portrait"><img src="assets/denis-non-la.webp" alt="Portrait abstrait de Denis Vuong souriant, en bleu nuit et rouge" width="1122" height="1402" fetchpriority="high"></figure>
   </section>
-  <section id="projets"><div class="section-head"><h2>Projets choisis</h2><a href="projets.html" class="inline">${grid}Tous les projets</a></div>
+  <section id="projets"><div class="section-head"><h2>Projets choisis</h2><a href="projets.html" class="pill all-projects">${grid}Tous les projets</a></div>
     <div class="selection">${projects.map(p=>`<a href="${p.id}.html" class="project-feature">${cover(p)}<div class="feature-copy"><span>${p.type}</span><h3>${p.name}</h3><p>${p.headline}</p><strong>Découvrir le projet ${external}</strong></div></a>`).join('')}</div>
   </section>
   ${skillSection()}
@@ -125,9 +126,10 @@ page('index','Denis Vuong — Développeur full-stack','Découvrez les projets w
   </section>
   <section class="resume" id="parcours">
     <h2>Mon <em>parcours</em></h2>
-    <article aria-labelledby="vincennes-title"><div>Dès janvier 2027<small>Vincennes, Val-de-Marne</small></div>
-    <div><h3 id="vincennes-title">Mairie de Vincennes</h3><strong>Ingénieur intégrateur low-code en alternance</strong>
-    <p>Je travaillerai avec les agents de la Ville pour comprendre leurs besoins et développer des applications pour les services municipaux. Avec Node-RED et Joget, je relierai ces applications aux outils existants pour automatiser les échanges de données.</p></div></article>
+    <article class="experience vincennes" aria-labelledby="vincennes-title"><div>Dès janvier 2027<small>Vincennes, Val-de-Marne</small></div>
+    <div class="experience-copy"><h3 id="vincennes-title">Mairie de Vincennes</h3><strong>Ingénieur intégrateur low-code en alternance</strong>
+    <p>Je travaillerai avec les agents de la Ville pour comprendre leurs besoins et développer des applications pour les services municipaux. Avec Node-RED et Joget, je relierai ces applications aux outils existants pour automatiser les échanges de données.</p></div>
+    <figure class="experience-preview"><div class="preview-media"><img src="assets/vincennes.jpg" alt="Façade de l’hôtel de ville de Vincennes" width="960" height="1202" loading="lazy"></div><figcaption>Photo : <a href="https://commons.wikimedia.org/wiki/File:H%C3%B4tel_Ville_Vincennes_6.jpg">Chabe01</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · recadrée</figcaption></figure></article>
     <article class="experience" tabindex="0" aria-labelledby="ats-title"><div>Février – avril 2025<small>Hô Chi Minh-Ville, Vietnam</small></div>
     <div class="experience-copy"><h3 id="ats-title">ATS Vietnam</h3><strong>Stage en développement IA et automatisation</strong>
     <p>Les équipes devaient transférer des milliers de lignes de nomenclatures depuis Excel vers SAP. J’ai créé des flux dans Power Automate pour extraire les données, parcourir les lignes et appliquer les conditions de saisie dans SAP.</p>
@@ -148,8 +150,6 @@ page('index','Denis Vuong — Développeur full-stack','Découvrez les projets w
     <article><div>2023 – 2026<small>Villetaneuse</small></div><div><h3>IUT de Villetaneuse</h3><strong>DUT informatique · Université Sorbonne Paris Nord</strong>
     <p>À l’IUT, j’ai appris à décomposer un problème en étapes, à les traduire en code et à vérifier le résultat avec des tests. En bases de données, j’ai appris à organiser les informations en tables et à les croiser avec des requêtes SQL.</p>
     <p>En équipe, on se répartissait les tâches et on utilisait Git pour réunir nos modifications. En présentant nos applications, j’ai appris à expliquer mes choix techniques.</p></div></article>
-    <article><div>2020 – 2023<small>Gonesse</small></div><div><h3>Lycée René Cassin</h3><strong>Baccalauréat général · Mention assez bien</strong>
-    <p>J’ai suivi les spécialités mathématiques, numérique et sciences informatiques, ainsi que langues, littératures et cultures étrangères en anglais.</p></div></article>
   </section>`);
 const backLink = `<a class="inline back" href="./#projets">${back}Projets choisis</a>`;
 page('projets','Tous les projets — Denis Vuong','Projets et dépôts de Denis Vuong.',`${backLink}<h1>Tous les <em>projets</em></h1>
