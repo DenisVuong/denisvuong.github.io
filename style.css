@@ -37,6 +37,8 @@ nav{gap:clamp(26px,3vw,54px)}
 .social .external{font-size:.86em;margin-left:-4px}
 .section-head{margin-bottom:28px;align-items:baseline}
 .section-head a{align-self:center;gap:10px}
+.section-head .all-projects{background:var(--accent);color:white;white-space:nowrap}
+@media(hover:hover){.section-head .all-projects:hover{background:var(--ink)}}
 .cover{position:relative;overflow:hidden;aspect-ratio:1.32;border-radius:16px;isolation:isolate;container-type:inline-size}
 .cover img{position:absolute;transition:scale 1s var(--ease),translate 1s var(--ease)}
 .savane{background:#f9ab6e}
@@ -392,3 +394,8 @@ main>.jolly img+img{width:40%}
     .hero-portrait:hover img{transform:rotate(-2deg) scale(1.02)}
   }
 }
+
+/* La mairie reste visible aux côtés du parcours. */
+.vincennes .preview-media img{object-fit:cover;object-position:center 48%}
+@media(min-width:801px) and (hover:hover) and (pointer:fine){.vincennes .experience-preview{opacity:1;transform:none}}
+@media(max-width:430px){.section-head .all-projects{padding:10px 13px}}
